@@ -4,11 +4,11 @@ Update this file whenever the current phase, active feature, or implementation s
 
 ## Current Phase
 
-- Editor chrome complete
+- Authentication complete
 
 ## Current Goal
 
-- Prepare the next editor feature unit.
+- Implement project creation and ownership.
 
 ## Completed
 
@@ -19,6 +19,8 @@ Update this file whenever the current phase, active feature, or implementation s
 - Added the reusable editor navbar and floating project sidebar shell.
 - Added sidebar toggle behavior, project tabs with empty states, and the new-project action affordance.
 - Confirmed the existing shadcn Dialog composition supports token-based title, description, and footer patterns for future dialogs.
+- Added Clerk authentication with dark token-based appearance overrides.
+- Added protected routing, dedicated sign-in and sign-up pages, session-aware home redirects, and the editor user menu.
 
 ## In Progress
 
@@ -26,7 +28,7 @@ Update this file whenever the current phase, active feature, or implementation s
 
 ## Next Up
 
-- Implement the next editor feature unit.
+- Implement project creation and ownership.
 
 ## Open Questions
 
@@ -41,3 +43,7 @@ Update this file whenever the current phase, active feature, or implementation s
 - Design-system verification completed with `npx tsc --noEmit` and `npm run build`.
 - Editor chrome verification completed with `npx tsc --noEmit`, `npm run lint`, and `npm run build`.
 - Editor chrome now composes at the root layout level through a focused client-side editor layout wrapper.
+- Authentication verified with `npx tsc --noEmit`, `npm run lint`, and `npm run build`.
+- Auth forms are contained in dark token-based cards with purple corner accents.
+- Auth layout now uses a 50/50 desktop split with a differentiated product panel, and Clerk typography explicitly uses Geist Sans and Geist Mono.
+- Clerk now uses the app's relative sign-in and sign-up routes for redirect decisions, keeping localhost and network-address access on the local auth UI.
